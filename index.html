@@ -3,77 +3,409 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#140c09">
-<meta name="description" content="Conheça o Brigadeiro de Encomenda, ebook com planilha no celular e quatro bônus para calcular preços de encomendas.">
+<meta name="theme-color" content="#170d0a">
+<meta name="description" content="Brigadeiro de Encomenda. Aprenda a calcular o preço do cento com a conta visual, planilha e quatro bônus.">
 <title>Brigadeiro de Encomenda</title>
 <style>
-:root{color-scheme:dark;--bg:#140c09;--panel:#24150f;--panel2:#302018;--gold:#dfb56d;--cream:#fff0d9;--muted:#e2cfbb;--pink:#d89899;--green:#4bf478;--line:#61442d}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--cream);font:18px/1.6 system-ui,Arial,sans-serif}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.18;text-wrap:balance}h1,h2{color:var(--gold);letter-spacing:-.035em}h1{font-size:clamp(2.25rem,5.2vw,4.6rem)}h2{font-size:clamp(1.8rem,3.5vw,3rem)}h3{font-size:1.3rem;color:var(--gold)}p{color:var(--muted)}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:4px}img{display:block;max-width:100%;height:auto}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.section{padding:68px 0;border-top:1px solid #ffffff12}.section h2{margin-bottom:25px}.top{position:sticky;top:0;z-index:5;background:#140c09f5;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;font-weight:800}.nav a{text-decoration:none}.navlink{border:1px solid var(--gold);padding:7px 15px;border-radius:9px;color:var(--gold);font-size:.9rem}.hero{padding:54px 0 65px;background:radial-gradient(ellipse at 75% 40%,#382114,transparent 58%)}.hero-grid,.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.hero img,.plan img{width:100%;border-radius:16px}.badge{display:inline-block;color:var(--gold);border:1px solid var(--line);background:var(--panel);padding:5px 13px;border-radius:50px;font-size:.86rem;font-weight:750;margin-bottom:16px}.hero p{margin:18px 0 24px;font-size:1.15rem}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 22px;background:var(--gold);color:#211107;font-weight:850;text-decoration:none;border-radius:11px;text-align:center;box-shadow:0 4px 0 #9d7035}.cta:hover{background:#f1cb89}.small{font-size:.9rem;color:var(--muted)}.hero .small{margin:13px 0 0;font-size:.95rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.card p{margin-top:8px}.pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.pages img,.quote img{width:100%;border-radius:12px}.pages figure,.quote{margin:0}.pages figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}.loss{color:#f5a4a4}.gain{color:var(--green)}.lines{list-style:none;padding:0;margin:10px 0 0}.lines li{padding:8px 0;border-bottom:1px solid var(--line)}.bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.bonus{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1fr);gap:18px;align-items:center}.bonus img{width:100%;border-radius:8px}.bonus-label{display:inline-block;color:var(--green);font-size:.76rem;font-weight:800;margin-bottom:7px}.old{color:#ff9292;text-decoration:line-through;font-weight:700;margin-top:10px}.free{font-size:clamp(1.8rem,3vw,2.7rem);font-weight:950;color:var(--green);line-height:1.15}.included{color:var(--cream);font-size:.72rem;font-weight:800}.price{font-size:clamp(3rem,6vw,5rem);line-height:1.15;font-weight:900;color:var(--gold);letter-spacing:-.06em}.plan{padding:24px;border:1px solid var(--gold);border-radius:20px;background:var(--panel)}.plan .cta{margin-top:18px}.seal{display:inline-block;border:1px solid var(--gold);border-radius:50px;padding:8px 15px;color:var(--gold);font-weight:800;margin-bottom:12px}details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:750;color:var(--cream)}details p{margin-top:9px}.close{text-align:center;background:var(--panel2)}.close .cta{margin-top:22px}footer{padding:32px 0;background:#0d0806}footer p{font-size:.92rem}footer a{overflow-wrap:anywhere}
-@media(max-width:850px){.bonus{grid-template-columns:1fr}.bonus img{max-width:270px;margin:auto}}
-@media(max-width:680px){body{font-size:17px}.section{padding:42px 0}.hero{padding:30px 0 40px}.hero-grid,.split,.grid,.pages,.compare,.bonus-grid{grid-template-columns:1fr;gap:16px}.hero-grid img{max-width:460px;margin:auto}.cta{width:100%}.card{padding:18px}.bonus{grid-template-columns:minmax(0,.75fr) minmax(0,1fr);gap:12px}.nav{font-size:.95rem}.navlink{white-space:nowrap}}
-@media(max-width:380px){.bonus{grid-template-columns:1fr}.wrap{width:calc(100% - 24px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--dark:#170d0a;--dark2:#27150f;--cream:#fff6e9;--paper:#fffcf7;--ink:#352117;--muted:#6d5141;--gold:#e2b66d;--gold-dark:#855018;--pink:#d39799;--green:#43f078;--line:#e5d3bf;--shadow:0 12px 30px #3b22121c;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.18;text-wrap:balance}
+h1,h2{font-family:var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(2.45rem,5.3vw,4.8rem);font-weight:700}
+h2{font-size:clamp(2rem,3.7vw,3.3rem)}
+h3{font-size:clamp(1.2rem,2vw,1.6rem)}
+p{color:var(--muted)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit}
+button,a,summary{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #b86a36;outline-offset:4px}
+.dark{background:var(--dark);color:var(--cream);--muted:#ead5c4}
+.dark h1,.dark h2,.dark h3{color:var(--gold)}
+.light{background:var(--paper)}
+.tinted{background:var(--cream)}
+.wrap{width:min(1168px,calc(100% - 40px));margin-inline:auto}
+.narrow{max-width:900px}
+.section{padding:clamp(48px,7vw,100px) 0}
+.section-heading{max-width:780px;margin:0 auto 32px;text-align:center}
+.section-heading p:not(.eyebrow){margin-top:12px}
+.eyebrow{color:var(--gold-dark);font-size:.78rem;letter-spacing:.14em;font-weight:800;line-height:1.5;text-transform:uppercase;margin-bottom:12px}
+.dark .eyebrow{color:var(--gold)}
+.hero{text-align:center;padding:clamp(28px,5vw,70px) 20px 48px;background:radial-gradient(ellipse at 50% 65%,#382016 0%,var(--dark) 65%)}
+.hero-inner{max-width:960px;margin:auto}
+.hero h1{color:var(--cream);max-width:900px;margin:auto}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:clamp(1.05rem,2vw,1.3rem);max-width:700px;margin:18px auto 25px}
+.hero-art{width:min(100%,760px);margin:20px auto 24px}
+.hero-art img{width:100%;mix-blend-mode:screen}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 24px;border:0;border-radius:12px;background:var(--gold);color:#25150b;text-decoration:none;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #a77736;transition:transform .18s,background .18s;text-align:center}
+.button:hover{background:#f0c885;transform:translateY(-2px)}
+.hero-note{font-size:.94rem;margin-top:15px}
+.float{position:relative;isolation:isolate;animation:float 5.5s ease-in-out infinite;will-change:transform}
+.float:after{content:"";position:absolute;z-index:-1;bottom:-8px;left:18%;width:64%;height:15px;border-radius:50%;background:#0006;filter:blur(10px);animation:shadow 5.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes shadow{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(.85);opacity:.4}}
+.pain-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pain-list li,.steps article,.audience article,.contents li,.compare article{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px}
+.pain-list li{display:flex;gap:14px;align-items:flex-start;font-weight:600}
+.pain-list li:before{content:"✓";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#efd6ce;color:#663c28;font-weight:800}
+.book{max-width:580px;margin:auto;perspective:1400px;touch-action:pan-y;border-radius:12px;box-shadow:0 15px 32px #43271530;cursor:grab}
+.book:active{cursor:grabbing}
+.page-sheet{transform-origin:left center;backface-visibility:hidden;overflow:hidden;border-radius:10px;background:var(--paper)}
+.page-sheet img{width:100%;height:auto}
+.page-sheet.turn{animation:turn .46s ease-in-out}
+@keyframes turn{0%{transform:rotateY(-65deg);opacity:.45}100%{transform:rotateY(0);opacity:1}}
+.controls{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px auto 0;flex-wrap:wrap}
+.controls button,.zoom{border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);cursor:pointer;padding:8px 13px;font-weight:700;min-height:42px}
+.controls button:hover,.zoom:hover{border-color:var(--gold-dark)}
+.dots{display:flex;gap:6px;align-items:center}
+.dots button{width:14px;min-height:14px;height:14px;border:1px solid #a77946;border-radius:50%;padding:0;background:transparent}
+.dots button[aria-current=true]{background:var(--gold-dark)}
+.controls .pause{font-size:.85rem}
+.dark .controls button{background:var(--dark2);color:var(--cream);border-color:#71513b}
+.page-count{text-align:center;font-size:.9rem;margin:6px 0}
+.zoom{display:block;margin:8px auto 0;font-size:.85rem}
+.steps,.audience,.compare,.plans{display:grid;gap:18px}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+.steps h3,.audience h3{color:var(--gold-dark)}
+.steps p,.audience p,.compare p:not(.eyebrow){margin-top:8px}
+.compare,.plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+.compare{max-width:900px;margin:auto}
+.compare article{padding:clamp(20px,3vw,32px)}
+.compare ul,.plan ul{padding-left:22px}
+.compare .calculated{background:#f4e6d3;border-color:#c59a63}
+.loss,.gain{font-size:1.5rem}
+.loss{color:#a63232}.gain{color:#28613a}
+.compare-slider{max-width:700px;margin:32px auto 12px;position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);--split:50%}
+.compare-text{position:absolute;inset:0;padding:clamp(15px,4vw,40px);display:flex;flex-direction:column;justify-content:center}
+.compare-text p:last-child{max-width:340px}
+.compare-image{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split));background:#eee0cc}
+.compare-image img{width:100%;height:100%;object-fit:contain}
+.compare-slider:after{content:"↔";position:absolute;left:var(--split);top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:38px;height:38px;background:var(--gold);border:2px solid var(--paper);border-radius:50%;pointer-events:none}
+.range-label{display:block;text-align:center;font-size:.9rem}
+#compare-range{display:block;width:min(100%,700px);margin:8px auto;accent-color:var(--gold-dark)}
+.audience{grid-template-columns:repeat(4,minmax(0,1fr))}
+.contents{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1000px;margin:auto}
+.contents li{display:flex;align-items:center;gap:14px;font-weight:700}
+.contents span{color:var(--gold-dark);font-family:var(--serif);font-size:1.65rem}
+.cover-art{max-width:230px;margin:30px auto 0}
+.cover-art img,.bonus-card img{width:100%;border-radius:9px}
+.bonus-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#795336 transparent;padding:14px 3px 24px;overscroll-behavior-x:contain}
+.bonus-card{flex:0 0 calc((100% - 20px)/2);scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center;gap:clamp(15px,2vw,26px);background:var(--dark2);border:1px solid #63412b;border-radius:20px;padding:clamp(18px,2.2vw,30px);min-width:0}
+.bonus-card:nth-child(2) .float,.bonus-card:nth-child(4) .float{animation-delay:-1.8s}
+.bonus-card p{color:var(--muted)}
+.bonus-card .eyebrow{color:var(--green);margin-bottom:6px}
+.bonus-card del{display:block;color:#ff9292;font-weight:700;margin-top:10px}
+.free{display:block;color:var(--green);font-size:clamp(1.9rem,3.7vw,3.1rem);line-height:1.15;font-weight:950}
+.bonus-card small{font-weight:800;font-size:.68rem}
+#bonus-count{min-width:65px;text-align:center;font-weight:700}
+.center{text-align:center}
+.dark .center{margin-top:25px}
+.plans{max-width:930px;margin:auto;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);background:var(--paper);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:flex-start}
+.plan-full{background:var(--dark);border-color:#6e492c}
+.plan h3{font-family:var(--serif);font-size:2rem;margin-bottom:8px}
+.plan .float{width:min(100%,310px);margin:10px auto}
+.plan .button{margin-top:auto;width:100%}
+.price{font-family:var(--serif);font-weight:700;font-size:clamp(2.7rem,5.4vw,4.5rem);line-height:1.2;color:var(--ink);margin-top:15px}
+.dark .price{color:var(--gold)}
+.terms{font-size:.76rem;font-weight:800;letter-spacing:.06em;margin-top:5px}
+.plan ul{margin:18px 0}
+.plan li{margin-bottom:5px}
+.seal{display:grid;align-content:center;justify-content:center;width:115px;height:115px;margin:0 auto 18px;border:3px double var(--gold-dark);border-radius:50%;color:var(--gold-dark);font-family:var(--serif);font-size:1.8rem;font-weight:800;line-height:1.1}
+.seal span{font:800 .7rem Arial,sans-serif;letter-spacing:.06em}
+#garantia h2{margin-bottom:10px}
+.faq details{border-bottom:1px solid var(--line);padding:17px 0}
+.faq summary{font-weight:750;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary:after{content:"+";font-size:1.4rem;line-height:1}
+.faq details[open] summary:after{content:"−"}
+.faq details p{margin:10px 0 0}
+.close h2{margin-bottom:12px}.close .button{margin-top:22px}
+footer{padding:30px 0;border-top:1px solid #583b28}
+footer p{font-size:.94rem;margin-top:6px}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);max-width:min(90vw,500px);padding:24px}
+dialog::backdrop{background:#0009}
+dialog .button{margin-top:16px}
+#zoom-dialog{max-width:min(95vw,900px);max-height:95vh;padding:10px;overflow:auto}
+#zoom-dialog img{max-height:80vh;width:auto;margin:auto}
+@media(max-width:900px){.audience{grid-template-columns:repeat(2,minmax(0,1fr))}.bonus-card{flex-basis:100%;grid-template-columns:minmax(0,.7fr) minmax(0,1fr)}}
+@media(max-width:640px){
+ body{font-size:16px}.wrap{width:calc(100% - 28px)}.section{padding:42px 0}
+ .hero{padding:26px 14px 36px}.hero h1{font-size:clamp(2.15rem,9vw,3.4rem)}
+ .hero-art{margin:14px auto 20px}.button{width:100%}
+ .steps,.compare,.plans,.contents{grid-template-columns:1fr}
+ .audience{gap:10px}.audience article{padding:14px}
+ .bonus-card{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:14px;padding:16px}
+ .bonus-card h3{font-size:1.12rem}.bonus-card p{font-size:.92rem}
+ .free{font-size:1.85rem}.compare-slider{aspect-ratio:1/1}
+ .controls .pause{width:auto}.plan .button{margin-top:20px}
+}
+@media(max-width:380px){.bonus-card{grid-template-columns:1fr}.bonus-card .float{max-width:190px;margin:auto}.audience{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Cada bônus ocupa uma posição completa do carrossel. */
+.bonus-track{max-width:900px;margin:auto}
+.bonus-card{flex-basis:100%;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,48px);padding:clamp(18px,3vw,36px)}
+.bonus-card .float{width:100%;max-width:260px;margin:auto}
+@media(max-width:640px){.bonus-card{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:14px;padding:16px}}
+@media(max-width:380px){.bonus-card{grid-template-columns:1fr}.bonus-card .float{max-width:180px}}
+.book,.compare-slider{animation:float 6.5s ease-in-out infinite}
+
 </style>
+
 </head>
 <body>
-<header class="top"><nav class="wrap nav"><a href="#inicio">Brigadeiro de Encomenda</a><a class="navlink" href="#oferta">Ver oferta</a></nav></header>
 <main>
-<section id="inicio" class="hero"><div class="wrap hero-grid">
-<div><span class="badge">E-book + planilha no celular</span><h1>Pare de pagar para trabalhar: descubra quanto custa seu cento de verdade</h1>
-<p>Calcule custo, preço e sobra das suas encomendas sem chutar valores.</p>
-<a class="cta buy" href="#oferta">Quero o Brigadeiro de Encomenda</a><p class="small">Acesso imediato · R$ 27,90</p></div>
-<img src="assets/01-mockup-aprovado.png" alt="Mockup aprovado do ebook, páginas internas e quatro bônus" width="1600" height="1600">
-</div></section>
-<section class="section"><div class="wrap"><h2>Alguma dessas situações parece familiar?</h2><div class="grid">
-<article class="card"><h3>O preço não cobriu o custo</h3><p>Cobrou R$ 90 e o custo era R$ 92.</p></article>
-<article class="card"><h3>Custos esquecidos</h3><p>Soma só o ingrediente e esquece embalagem, gás e tempo.</p></article>
-<article class="card"><h3>Medo de cobrar mais caro</h3><p>Fica insegura ao definir o preço da encomenda.</p></article>
-<article class="card"><h3>Encomenda sem sinal</h3><p>Precisa comprar os ingredientes antes de receber.</p></article>
-<article class="card"><h3>Sábado inteiro ocupado</h3><p>Trabalha o dia todo e sobra quase nada.</p></article>
-</div></div></section>
-<section class="section"><div class="wrap"><h2>Conheça algumas páginas</h2><div class="pages">
-<figure><img loading="lazy" src="assets/07-pagina-interna-01.jpg" alt="Página interna 01"><figcaption>Página 01</figcaption></figure>
-<figure><img loading="lazy" src="assets/08-pagina-interna-02.jpg" alt="Página interna 02"><figcaption>Página 02</figcaption></figure>
-<figure><img loading="lazy" src="assets/09-pagina-interna-03.jpg" alt="Página interna 03"><figcaption>Página 03</figcaption></figure>
-<figure><img loading="lazy" src="assets/10-pagina-interna-04.jpg" alt="Página interna 04"><figcaption>Página 04</figcaption></figure>
-</div></div></section>
-<section class="section"><div class="wrap"><h2>Veja a diferença entre chutar e calcular</h2><p class="small">Exemplo de cento de brigadeiros de 15 g.</p><div class="compare">
-<article class="card"><h3>No chute</h3><ul class="lines"><li>Cobrou R$ 90</li><li>Custo R$ 92</li><li class="loss"><strong>Perdeu R$ 2</strong></li></ul></article>
-<article class="card"><h3>Com a conta</h3><ul class="lines"><li>Custo R$ 92</li><li>Venda R$ 138</li><li class="gain"><strong>Sobra R$ 46</strong></li></ul></article>
-</div></div></section>
-<section class="section"><div class="wrap"><h2>Para quem é</h2><div class="grid">
-<article class="card"><h3>Confeiteiras</h3><p>Já vendem brigadeiros por encomenda.</p></article>
-<article class="card"><h3>Cento e meio cento</h3><p>Fazem encomendas nas duas quantidades.</p></article>
-<article class="card"><h3>Pedidos pelo WhatsApp</h3><p>Querem organizar os pedidos e os sinais.</p></article>
-<article class="card"><h3>Preço próprio</h3><p>Querem parar de copiar o preço dos outros.</p></article>
-</div></div></section>
-<section class="section"><div class="wrap split"><div><h2>O que tem dentro</h2><ul class="lines"><li>Custo por sabor</li><li>Preço do cento e meio cento</li><li>Embalagem, gás e tempo na conta</li><li>Sinal que cobre o custo</li><li>Agenda de pedidos</li></ul></div><img loading="lazy" src="assets/02-capa-principal.jpg" alt="Capa principal do ebook"></div></section>
-<section class="section"><div class="wrap"><h2>E isso não é tudo: você também receberá 4 bônus</h2><div class="bonus-grid">
-<article class="card bonus"><img loading="lazy" src="assets/03-bonus-1-da-cotacao-ao-sinal.jpg" alt="Capa Da Cotação ao Sinal"><div><span class="bonus-label">BÔNUS 1</span><h3>Da Cotação ao Sinal</h3><p>Organize a confirmação do pedido e o recebimento do sinal.</p><div class="old">De R$ 19,90</div><div class="free">GRÁTIS!</div><div class="included">INCLUSO NO PLANO COMPLETO</div></div></article>
-<article class="card bonus"><img loading="lazy" src="assets/04-bonus-2-lista-interna-de-precos.jpg" alt="Capa Lista Interna de Preços"><div><span class="bonus-label">BÔNUS 2</span><h3>Lista Interna de Preços</h3><p>Consulte os preços de cada sabor ao responder orçamentos.</p><div class="old">De R$ 19,90</div><div class="free">GRÁTIS!</div><div class="included">INCLUSO NO PLANO COMPLETO</div></div></article>
-<article class="card bonus"><img loading="lazy" src="assets/05-bonus-3-agenda-da-encomenda.jpg" alt="Capa Agenda da Encomenda"><div><span class="bonus-label">BÔNUS 3</span><h3>Agenda da Encomenda</h3><p>Registre pedidos, sinal, saldo e entrega em um só lugar.</p><div class="old">De R$ 19,90</div><div class="free">GRÁTIS!</div><div class="included">INCLUSO NO PLANO COMPLETO</div></div></article>
-<article class="card bonus"><img loading="lazy" src="assets/06-bonus-4-fichas-de-sabores-precificados.jpg" alt="Capa Fichas de Sabores Precificados"><div><span class="bonus-label">BÔNUS 4</span><h3>Fichas de Sabores Precificados</h3><p>Consulte custos e preços dos sabores e atualize os valores dos insumos.</p><div class="old">De R$ 19,90</div><div class="free">GRÁTIS!</div><div class="included">INCLUSO NO PLANO COMPLETO</div></div></article>
-</div></div></section>
-<section class="section" id="oferta"><div class="wrap"><div class="plan split">
-<img loading="lazy" src="assets/01-mockup-aprovado.png" alt="Mockup do plano completo">
-<div><h2>Plano completo</h2><div class="price">R$ 27,90</div><p>Pagamento único · garantia de 7 dias</p><ul class="lines"><li>E-book em PDF</li><li>Planilha no celular</li><li>4 bônus inclusos</li><li>Acesso imediato após confirmação</li></ul><p>Pix e cartão</p><a class="cta buy" href="https://wa.me/5585998420676?text=Quero%20garantir%20o%20Brigadeiro%20de%20Encomenda">Quero garantir o meu</a><p class="small">Atendimento de compra pelo WhatsApp.</p></div>
-</div></div></section>
-<section class="section"><div class="wrap"><span class="seal">Garantia de 7 dias</span><h2>Como pedir reembolso</h2><p>Entre em contato pelo WhatsApp ou e-mail em até 7 dias após a compra e informe os dados do pedido para solicitar o reembolso.</p></div></section>
-<section class="section"><div class="wrap"><h2>Perguntas frequentes</h2>
-<details><summary>Como recebo?</summary><p>O material digital fica disponível após a confirmação do pagamento.</p></details>
-<details><summary>Funciona no celular?</summary><p>Sim. Você pode consultar o PDF e usar a planilha no celular.</p></details>
-<details><summary>Preciso saber Excel?</summary><p>Não. A proposta é facilitar o cálculo dos preços.</p></details>
-<details><summary>Serve para meio cento?</summary><p>Sim. O material contempla preço do cento e do meio cento.</p></details>
-<details><summary>Como pago?</summary><p>As opções são Pix e cartão. Entre em contato pelo WhatsApp para finalizar.</p></details>
-<details><summary>Tem suporte?</summary><p>Para dúvidas, escreva para mapasclarice@gmail.com ou fale pelo WhatsApp.</p></details>
-</div></section>
-<section class="section close"><div class="wrap"><h2>No próximo sábado cheio, você vai chutar o preço ou saber quanto sobra?</h2><a class="cta buy" href="#oferta">Quero garantir o meu</a></div></section>
+<section class="hero dark">
+  <div class="hero-inner">
+    <p class="eyebrow">BRIGADEIRO DE ENCOMENDA · PRECIFICAÇÃO · VENDA POR ENCOMENDA</p>
+    <h1>Pare de pagar para trabalhar: <span>descubra quanto custa seu cento de verdade</span></h1>
+    <p class="hero-sub">Você vende brigadeiros, trabalha o sábado inteiro e ainda fica na dúvida de quanto sobrou. Aprenda a calcular o custo e definir seu preço com clareza.</p>
+    <div class="float hero-art"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/01-mockup-aprovado.png" alt="Mockup do ebook Brigadeiro de Encomenda com páginas internas e quatro bônus" width="1600" height="1600"></div>
+    <a class="button" href="#planos">Quero o Brigadeiro de Encomenda <span aria-hidden="true">→</span></a>
+    <p class="hero-note">Acesso imediato · R$ 27,90 no plano completo</p>
+  </div>
+</section>
+<section class="light section" id="dores">
+  <div class="wrap narrow">
+    <header class="section-heading"><p class="eyebrow">O PROBLEMA REAL</p><h2>Alguma dessas situações parece familiar?</h2></header>
+    <ul class="pain-list">
+      <li>Cobrou R$ 90 e descobriu que o custo era R$ 92.</li>
+      <li>Soma só o ingrediente e esquece embalagem, gás e tempo.</li>
+      <li>Tem medo de cobrar mais caro e perder o pedido.</li>
+      <li>Recebe encomenda sem sinal e precisa pagar os ingredientes antes.</li>
+      <li>Trabalha o sábado inteiro e sobra quase nada.</li>
+    </ul>
+  </div>
+</section>
+<section class="light section tinted" id="material">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">VEJA POR DENTRO</p><h2>Conheça algumas páginas</h2><p>Vire a página para conhecer a conta visual do começo ao fim.</p></header>
+    <div class="book" id="book" tabindex="0" aria-label="Livro interativo. Use as setas para virar a página.">
+      <div class="page-sheet"><img id="page-image" src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/07-pagina-interna-01.jpg" alt="Página interna 01" width="1122" height="1584"></div>
+    </div>
+    <div class="controls" aria-label="Controles do livro">
+      <button type="button" id="prev" aria-label="Página anterior">←</button>
+      <div id="dots" class="dots"></div>
+      <button type="button" id="next" aria-label="Próxima página">→</button>
+      <button type="button" id="pause-pages" class="pause" aria-label="Pausar carrossel de páginas">Pausar</button>
+    </div>
+    <p class="page-count" id="page-count" aria-live="polite">Página 01 de 04</p>
+    <div class="steps">
+      <article><h3>OLHAR</h3><p>Abra a página e identifique os custos do exemplo.</p></article>
+      <article><h3>SEGUIR A CONTA</h3><p>Acompanhe os valores de ingredientes, embalagem, gás e tempo.</p></article>
+      <article><h3>FIXAR O PREÇO</h3><p>Use a conta como base para definir o preço da encomenda.</p></article>
+    </div>
+  </div>
+</section>
+<section class="light section" id="comparacao">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">DUAS FORMAS DE PRECIFICAR</p><h2>Veja a diferença entre chutar e calcular</h2><p>Exemplo de cento de brigadeiros de 15 g.</p></header>
+    <div class="compare">
+      <article><p class="eyebrow">NO CHUTE</p><h3>O preço não cobre o custo</h3><ul><li>Cobrou R$ 90</li><li>Custo R$ 92</li></ul><strong class="loss">Perdeu R$ 2</strong></article>
+      <article class="calculated"><p class="eyebrow">COM A CONTA</p><h3>O preço considera os custos</h3><ul><li>Custo R$ 92</li><li>Venda R$ 138</li></ul><strong class="gain">Sobra R$ 46</strong></article>
+    </div>
+    <div class="compare-slider" id="comparison">
+      <div class="compare-text"><p class="eyebrow">EXPLICAÇÃO EM TEXTO</p><h3>Quanto custa seu cento?</h3><p>Some os custos dos ingredientes, da embalagem, do gás e do seu tempo. Depois defina o preço e confira quanto sobra.</p></div>
+      <div class="compare-image"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/07-pagina-interna-01.jpg" alt="Exemplo visual da conta de custos" loading="lazy"></div>
+    </div>
+    <label class="range-label" for="compare-range">Deslize para comparar texto e página visual</label>
+    <input type="range" min="0" max="100" value="50" id="compare-range">
+  </div>
+</section>
+<section class="light section tinted">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">PARA QUEM É</p><h2>Para quem vende brigadeiros por encomenda</h2></header>
+    <div class="audience">
+      <article><h3>Confeiteira por encomenda</h3><p>Já vende brigadeiros e quer calcular os preços com mais clareza.</p></article>
+      <article><h3>Cento e meio cento</h3><p>Prepara pedidos em diferentes quantidades.</p></article>
+      <article><h3>Pedidos pelo WhatsApp</h3><p>Quer organizar orçamentos, sinais e entregas.</p></article>
+      <article><h3>Preço próprio</h3><p>Quer parar de copiar o preço de outras confeiteiras.</p></article>
+    </div>
+  </div>
+</section>
+<section class="light section" id="conteudo">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">O QUE TEM DENTRO</p><h2>Uma conta visual para cada encomenda</h2></header>
+    <ol class="contents">
+      <li><span>01</span> Custo por sabor</li>
+      <li><span>02</span> Preço do cento e meio cento</li>
+      <li><span>03</span> Embalagem, gás e tempo na conta</li>
+      <li><span>04</span> Sinal que cobre o custo</li>
+      <li><span>05</span> Agenda de pedidos</li>
+      <li><span>06</span> 8 sabores precificados</li>
+    </ol>
+    <div class="float cover-art"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/02-capa-principal.jpg" alt="Capa principal do ebook" loading="lazy"></div>
+  </div>
+</section>
+<section class="dark section" id="bonus">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">E ISSO NÃO É TUDO</p><h2>Você também receberá 4 bônus</h2><p>Materiais para organizar seus preços e suas encomendas.</p></header>
+    <div class="bonus-track" id="bonus-track" aria-label="Carrossel de bônus">
+      <article class="bonus-card"><div class="float"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/03-bonus-1-da-cotacao-ao-sinal.jpg" alt="Capa Da Cotação ao Sinal" loading="lazy"></div><div><p class="eyebrow">BÔNUS 01</p><h3>Da Cotação ao Sinal</h3><p>Organize o orçamento, confirme o pedido e registre o sinal.</p><del>De R$ 19,90</del><strong class="free">GRÁTIS!</strong><small>INCLUSO NO PLANO COMPLETO</small></div></article>
+      <article class="bonus-card"><div class="float"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/04-bonus-2-lista-interna-de-precos.jpg" alt="Capa Lista Interna de Preços" loading="lazy"></div><div><p class="eyebrow">BÔNUS 02</p><h3>Lista Interna de Preços</h3><p>Consulte os preços de cada sabor ao responder orçamentos.</p><del>De R$ 19,90</del><strong class="free">GRÁTIS!</strong><small>INCLUSO NO PLANO COMPLETO</small></div></article>
+      <article class="bonus-card"><div class="float"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/05-bonus-3-agenda-da-encomenda.jpg" alt="Capa Agenda da Encomenda" loading="lazy"></div><div><p class="eyebrow">BÔNUS 03</p><h3>Agenda da Encomenda</h3><p>Registre pedidos, sinal, saldo e entrega em um só lugar.</p><del>De R$ 19,90</del><strong class="free">GRÁTIS!</strong><small>INCLUSO NO PLANO COMPLETO</small></div></article>
+      <article class="bonus-card"><div class="float"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/06-bonus-4-fichas-de-sabores-precificados.jpg" alt="Capa Fichas de Sabores Precificados" loading="lazy"></div><div><p class="eyebrow">BÔNUS 04</p><h3>Fichas de Sabores Precificados</h3><p>Consulte custos e preços dos sabores e atualize os valores dos insumos.</p><del>De R$ 19,90</del><strong class="free">GRÁTIS!</strong><small>INCLUSO NO PLANO COMPLETO</small></div></article>
+    </div>
+    <div class="controls"><button id="bonus-prev" type="button" aria-label="Bônus anterior">←</button><span id="bonus-count">01 / 04</span><button id="bonus-next" type="button" aria-label="Próximo bônus">→</button><button class="pause" id="pause-bonus" type="button">Pausar</button></div>
+    <div class="center"><a class="button" href="#planos">Escolher meu plano →</a></div>
+  </div>
+</section>
+<section class="light section" id="planos">
+  <div class="wrap">
+    <header class="section-heading"><p class="eyebrow">ESCOLHA SEU PLANO</p><h2>Brigadeiro de Encomenda</h2><p>Escolha o ebook em PDF ou leve também a planilha e os quatro bônus.</p></header>
+    <div class="plans">
+      <article class="plan"><p class="eyebrow">O ESSENCIAL PARA COMEÇAR</p><h3>Plano básico</h3><p>E-book Brigadeiro de Encomenda em PDF</p><div class="price">R$ 19,90</div><p class="terms">PAGAMENTO ÚNICO · GARANTIA DE 7 DIAS</p><ul><li>E-book em PDF</li><li>Consulta no celular ou computador</li><li>Acesso após a confirmação</li></ul><p>Não inclui os quatro bônus.</p><button class="button" type="button" data-plan="basico">Escolher plano básico →</button></article>
+      <article class="plan plan-full dark"><p class="eyebrow">EBOOK + PLANILHA + 4 BÔNUS</p><h3>Plano completo</h3><div class="float"><img src="https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/01-mockup-aprovado.png" alt="Mockup do plano completo" loading="lazy"></div><div class="price">R$ 27,90</div><p class="terms">PAGAMENTO ÚNICO · GARANTIA DE 7 DIAS</p><ul><li>E-book em PDF</li><li>Planilha no celular</li><li>Bônus 01 · Da Cotação ao Sinal</li><li>Bônus 02 · Lista Interna de Preços</li><li>Bônus 03 · Agenda da Encomenda</li><li>Bônus 04 · Fichas de Sabores Precificados</li><li>Acesso imediato após confirmação</li></ul><button class="button" type="button" data-plan="completo">Quero o plano completo →</button></article>
+    </div>
+  </div>
+</section>
+<section class="light section tinted" id="garantia">
+  <div class="wrap narrow center"><div class="seal">7 DIAS<br><span>DE GARANTIA</span></div><h2>Garantia de 7 dias</h2><p>Para solicitar reembolso em até 7 dias após a compra, entre em contato pelo e-mail ou WhatsApp e informe os dados do pedido.</p></div>
+</section>
+<section class="light section" id="duvidas">
+  <div class="wrap narrow">
+    <header class="section-heading"><p class="eyebrow">DÚVIDAS</p><h2>Perguntas frequentes</h2></header>
+    <div class="faq">
+      <details><summary>Como recebo?</summary><p>O material digital fica disponível após a confirmação do pagamento.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Sim. Você pode consultar o PDF e usar a planilha do plano completo no celular.</p></details>
+      <details><summary>Preciso saber Excel?</summary><p>Não. A planilha foi pensada para facilitar o cálculo dos preços.</p></details>
+      <details><summary>Serve para meio cento?</summary><p>Sim. O material aborda o preço do cento e do meio cento.</p></details>
+      <details><summary>Como pago?</summary><p>As formas de pagamento disponíveis são Pix e cartão.</p></details>
+      <details><summary>Tem suporte?</summary><p>Fale com a equipe pelo <a href="mailto:mapasclarice@gmail.com">e-mail</a> ou pelo <a href="https://wa.me/5585998420676">WhatsApp</a>.</p></details>
+    </div>
+  </div>
+</section>
+<section class="dark section close">
+  <div class="wrap narrow center"><h2>No próximo sábado cheio, você vai chutar o preço ou saber quanto sobra?</h2><p>Brigadeiro de Encomenda em PDF. Acesso imediato após a confirmação.</p><a class="button" href="#planos">Escolher meu plano →</a></div>
+</section>
 </main>
-<footer><div class="wrap"><strong>Brigadeiro de Encomenda</strong><p><a href="mailto:mapasclarice@gmail.com">mapasclarice@gmail.com</a></p><p><a href="https://wa.me/5585998420676">WhatsApp (85) 99842-0676</a></p><p>Os resultados variam de pessoa para pessoa.</p></div></footer>
+<footer class="dark"><div class="wrap"><strong>Brigadeiro de Encomenda</strong><p><a href="mailto:mapasclarice@gmail.com">mapasclarice@gmail.com</a> · <a href="https://wa.me/5585998420676">WhatsApp (85) 99842-0676</a></p><p>Os resultados variam de pessoa para pessoa.</p></div></footer>
+<dialog id="checkout-dialog"><h2>Compra temporariamente indisponível</h2><p>O link de pagamento deste plano ainda não foi configurado. Para suporte, escreva para <a href="mailto:mapasclarice@gmail.com">mapasclarice@gmail.com</a>.</p><button type="button" id="close-dialog" class="button">Fechar</button></dialog>
 <script>
-// Substitua por seu link de checkout quando estiver disponível.
-const LINK_CHECKOUT = 'https://wa.me/5585998420676?text=Quero%20garantir%20o%20Brigadeiro%20de%20Encomenda';
-document.querySelectorAll('a.buy').forEach(link => { link.href = LINK_CHECKOUT; });
+// Configure os dois links reais de pagamento antes de abrir as vendas.
+const LINK_CHECKOUT = {
+  basico: "https://wa.me/5585998420676?text=Quero%20garantir%20o%20Brigadeiro%20de%20Encomenda",
+  completo: "https://wa.me/5585998420676?text=Quero%20garantir%20o%20Brigadeiro%20de%20Encomenda"
+};
+const pages = [
+  "https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/07-pagina-interna-01.jpg",
+  "https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/08-pagina-interna-02.jpg",
+  "https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/09-pagina-interna-03.jpg",
+  "https://raw.githubusercontent.com/af-rdx/Brigadeiro/39316e2086ac70f047bb0b5d87ab77fb457f9c4c/assets/10-pagina-interna-04.jpg"
+];
+const byId = id => document.getElementById(id);
+const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+const book = byId("book"), sheet = book.querySelector(".page-sheet"), pageImage = byId("page-image");
+let page = 0, pagePaused = reduced.matches, pageTimer, touchStart = null;
+const dots = pages.map((_, i) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.setAttribute("aria-label", "Ir para a página " + (i + 1));
+  b.addEventListener("click", () => { showPage(i); restartPages(); });
+  byId("dots").append(b);
+  return b;
+});
+function showPage(i) {
+  page = (i + pages.length) % pages.length;
+  pageImage.src = pages[page];
+  pageImage.alt = "Página interna " + String(page + 1).padStart(2, "0");
+  byId("page-count").textContent = "Página " + String(page + 1).padStart(2, "0") + " de 04";
+  dots.forEach((d, n) => d.setAttribute("aria-current", String(n === page)));
+  sheet.classList.remove("turn");
+  if (!reduced.matches) { void sheet.offsetWidth; sheet.classList.add("turn"); }
+}
+function restartPages() {
+  clearInterval(pageTimer);
+  if (!pagePaused && !document.hidden) pageTimer = setInterval(() => showPage(page + 1), 6000);
+}
+function manualPage(i) { showPage(i); restartPages(); }
+byId("prev").onclick = () => manualPage(page - 1);
+byId("next").onclick = () => manualPage(page + 1);
+book.addEventListener("keydown", e => {
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    e.preventDefault(); manualPage(page + (e.key === "ArrowRight" ? 1 : -1));
+  }
+});
+book.addEventListener("pointerdown", e => { touchStart = e.clientX; book.setPointerCapture(e.pointerId); });
+book.addEventListener("pointerup", e => {
+  if (touchStart !== null && Math.abs(e.clientX - touchStart) > 35) manualPage(page + (e.clientX < touchStart ? 1 : -1));
+  touchStart = null;
+});
+book.addEventListener("pointercancel", () => { touchStart = null; });
+byId("pause-pages").onclick = () => {
+  pagePaused = !pagePaused;
+  byId("pause-pages").textContent = pagePaused ? "Continuar" : "Pausar";
+  byId("pause-pages").setAttribute("aria-label", (pagePaused ? "Continuar" : "Pausar") + " carrossel de páginas");
+  restartPages();
+};
+const zoomButton = document.createElement("button");
+zoomButton.type = "button"; zoomButton.className = "zoom"; zoomButton.textContent = "Ampliar página";
+document.querySelector(".page-count").after(zoomButton);
+const zoomDialog = document.createElement("dialog");
+zoomDialog.id = "zoom-dialog";
+zoomDialog.innerHTML = '<img alt=""><button type="button" class="button">Fechar imagem</button>';
+document.body.append(zoomDialog);
+zoomButton.onclick = () => {
+  clearInterval(pageTimer);
+  zoomDialog.querySelector("img").src = pages[page];
+  zoomDialog.querySelector("img").alt = pageImage.alt;
+  zoomDialog.showModal();
+};
+zoomDialog.querySelector("button").onclick = () => zoomDialog.close();
+zoomDialog.addEventListener("close", restartPages);
+showPage(0);
+restartPages();
+const track = byId("bonus-track"), cards = [...track.querySelectorAll(".bonus-card")];
+let bonus = 0, bonusPaused = reduced.matches, bonusTimer, scrollTimer;
+function showBonus(i) {
+  bonus = (i + cards.length) % cards.length;
+  const left = cards[bonus].offsetLeft - cards[0].offsetLeft;
+  track.scrollTo({left, behavior: reduced.matches ? "instant" : "smooth"});
+  byId("bonus-count").textContent = String(bonus + 1).padStart(2, "0") + " / 04";
+}
+function restartBonus() {
+  clearInterval(bonusTimer);
+  if (!bonusPaused && !document.hidden) bonusTimer = setInterval(() => showBonus(bonus + 1), 7000);
+}
+byId("bonus-prev").onclick = () => { showBonus(bonus - 1); restartBonus(); };
+byId("bonus-next").onclick = () => { showBonus(bonus + 1); restartBonus(); };
+byId("pause-bonus").onclick = () => {
+  bonusPaused = !bonusPaused;
+  byId("pause-bonus").textContent = bonusPaused ? "Continuar" : "Pausar";
+  restartBonus();
+};
+track.addEventListener("scroll", () => {
+  clearTimeout(scrollTimer);
+  scrollTimer = setTimeout(() => {
+    const positions = cards.map(c => c.offsetLeft - cards[0].offsetLeft);
+    const max = track.scrollWidth - track.clientWidth;
+    let best = 0;
+    positions.forEach((x, i) => { if (Math.abs(Math.min(x,max) - track.scrollLeft) < Math.abs(Math.min(positions[best],max) - track.scrollLeft)) best = i; });
+    bonus = best;
+    byId("bonus-count").textContent = String(bonus + 1).padStart(2, "0") + " / 04";
+  }, 180);
+}, {passive:true});
+track.addEventListener("pointerdown", () => clearInterval(bonusTimer));
+track.addEventListener("pointerup", restartBonus);
+track.addEventListener("pointercancel", restartBonus);
+window.addEventListener("resize", () => { showBonus(bonus); });
+restartBonus();
+byId("compare-range").addEventListener("input", e => {
+  byId("comparison").style.setProperty("--split", e.target.value + "%");
+});
+document.querySelectorAll("[data-plan]").forEach(button => {
+  button.addEventListener("click", () => {
+    const url = LINK_CHECKOUT[button.dataset.plan];
+    if (url && /^https:\/\//i.test(url)) { window.location.assign(url); return; }
+    byId("checkout-dialog").showModal();
+  });
+});
+byId("close-dialog").onclick = () => byId("checkout-dialog").close();
+document.addEventListener("visibilitychange", () => { restartPages(); restartBonus(); });
+
 </script>
 </body>
 </html>
